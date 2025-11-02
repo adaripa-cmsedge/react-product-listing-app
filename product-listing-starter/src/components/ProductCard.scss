@@ -1,0 +1,8 @@
+
+  /* Minimal styling to avoid import error and keep basic layout */
+  .card {
+    img.card-img-top {
+      max-height: 200px;
+      object-fit: contain;
+    }
+  }

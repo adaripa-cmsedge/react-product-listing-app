@@ -1,5 +1,4 @@
-@import "../styles/_variables.scss";
-@import "../styles/_components.scss";
+@use "index" as *;
 
 body {
   background: #f8f9fa;

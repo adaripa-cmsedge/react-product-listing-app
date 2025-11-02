@@ -1,4 +1,3 @@
-import React from "react";
 // import { Routes, Route } from "react-router-dom";
 // import Navbar from "./components/Navbar";
 // import Home from "./pages/Home";
@@ -19,9 +18,8 @@ import React from "react";
 //     </div>
 //   );
 // }
-const ProductCard = () => <div className="card">Sample Product
-<button onClick={ () => console.log('clicked !!!')}>Click Here</button>
-</div>;
+import React from "react";
+import Products from "./pages/Products";
 
 const NavMenubar = () => <div className="card">Navigation Menu Bar</div>;
 
@@ -30,7 +28,7 @@ function App() {
     <>
       <h1 className="text-center mt-3">My Store</h1>
       <NavMenubar />
-      <ProductCard />
+      <Products />
     </>
   );
 }
